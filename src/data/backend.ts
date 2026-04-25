@@ -1,0 +1,177 @@
+import type { Resource } from '../types'
+
+export const backendResources: Resource[] = [
+  // Python
+  {
+    id: 'be-01',
+    title: 'Python 官方文档',
+    desc: 'Python官方教程和文档，从Hello World到高级特性，有中文版',
+    url: 'https://docs.python.org/zh-cn/3/',
+    category: 'backend',
+    tags: ['Python', '官方', '中文'],
+    difficulty: 'beginner',
+    free: true,
+    lang: 'both',
+    type: 'docs',
+    icon: '🐍',
+    tab: 'python'
+  },
+  {
+    id: 'be-02',
+    title: 'Django 官方文档',
+    desc: 'Django官方文档，"有期限的完美主义者的Web框架"，内置ORM/Admin/Auth',
+    url: 'https://docs.djangoproject.com/',
+    category: 'backend',
+    tags: ['Python', 'Django', 'Web框架'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'en',
+    type: 'docs',
+    icon: '🎸',
+    tab: 'python'
+  },
+  {
+    id: 'be-03',
+    title: 'FastAPI 文档',
+    desc: '现代Python高性能Web框架，自动生成API文档，类型提示，异步支持',
+    url: 'https://fastapi.tiangolo.com/',
+    category: 'backend',
+    tags: ['Python', 'FastAPI', 'REST API', '异步'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'en',
+    type: 'docs',
+    icon: '⚡',
+    tab: 'python'
+  },
+  // Node.js
+  {
+    id: 'be-04',
+    title: 'Node.js 官方文档',
+    desc: 'Node.js官方API文档，事件驱动、非阻塞IO，适合构建高性能后端服务',
+    url: 'https://nodejs.org/zh-cn/docs/',
+    category: 'backend',
+    tags: ['Node.js', '官方', 'JavaScript', '后端'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'both',
+    type: 'docs',
+    icon: '💚',
+    tab: 'nodejs'
+  },
+  {
+    id: 'be-05',
+    title: 'Express.js 文档',
+    desc: 'Node.js最流行的Web框架，轻量灵活，中间件系统强大',
+    url: 'https://expressjs.com/',
+    category: 'backend',
+    tags: ['Node.js', 'Express', 'Web框架', '中间件'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'en',
+    type: 'docs',
+    icon: '🚂',
+    tab: 'nodejs'
+  },
+  {
+    id: 'be-06',
+    title: 'NestJS 文档',
+    desc: '企业级Node.js框架，TypeScript原生，Angular风格架构，适合大型项目',
+    url: 'https://nestjs.com/',
+    category: 'backend',
+    tags: ['Node.js', 'NestJS', 'TypeScript', '企业级'],
+    difficulty: 'advanced',
+    free: true,
+    lang: 'en',
+    type: 'docs',
+    icon: '🐈',
+    tab: 'nodejs'
+  },
+  // Java
+  {
+    id: 'be-07',
+    title: 'Spring Boot 官方文档',
+    desc: 'Java生态最流行的框架，约定大于配置，快速构建生产级应用',
+    url: 'https://spring.io/projects/spring-boot',
+    category: 'backend',
+    tags: ['Java', 'Spring Boot', 'Web框架', '企业级'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'en',
+    type: 'docs',
+    icon: '🍃',
+    tab: 'java'
+  },
+  {
+    id: 'be-08',
+    title: '廖雪峰Java教程',
+    desc: '廖雪峰出品的Java入门教程，中文讲解，从基础语法到Web开发，适合初学者',
+    url: 'https://www.liaoxuefeng.com/wiki/1252599548343744',
+    category: 'backend',
+    tags: ['Java', '中文', '入门', '廖雪峰'],
+    difficulty: 'beginner',
+    free: true,
+    lang: 'zh',
+    type: 'book',
+    icon: '☕',
+    tab: 'java'
+  },
+  // Go
+  {
+    id: 'be-09',
+    title: 'A Tour of Go',
+    desc: 'Go官方交互式教程，边写边运行，快速上手Go语言核心特性',
+    url: 'https://go.dev/tour/',
+    category: 'backend',
+    tags: ['Go', 'Golang', '官方', '交互式'],
+    difficulty: 'beginner',
+    free: true,
+    lang: 'en',
+    type: 'course',
+    icon: '🐹',
+    tab: 'go'
+  },
+  {
+    id: 'be-10',
+    title: 'Go by Example',
+    desc: '通过实例学Go，每个概念配代码示例，实战导向，快速查阅',
+    url: 'https://gobyexample.com/',
+    category: 'backend',
+    tags: ['Go', 'Golang', '实例', '快速学习'],
+    difficulty: 'beginner',
+    free: true,
+    lang: 'en',
+    type: 'docs',
+    icon: '🎯',
+    tab: 'go'
+  },
+  // API设计
+  {
+    id: 'be-11',
+    title: 'RESTful API 设计最佳实践',
+    desc: 'Microsoft出品的REST API设计指南，涵盖命名规范/版本控制/错误处理',
+    url: 'https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design',
+    category: 'backend',
+    tags: ['REST', 'API设计', 'HTTP', 'Microsoft'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'en',
+    type: 'docs',
+    icon: '🔌',
+    tab: 'api'
+  },
+  {
+    id: 'be-12',
+    title: 'GraphQL 官方文档',
+    desc: 'Facebook开发的API查询语言，按需获取数据，减少过度/不足获取问题',
+    url: 'https://graphql.org/learn/',
+    category: 'backend',
+    tags: ['GraphQL', 'API', 'Facebook', '查询语言'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'en',
+    type: 'docs',
+    icon: '🔮',
+    tab: 'api'
+  }
+]

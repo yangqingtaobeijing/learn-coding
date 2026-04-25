@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg: #FFFBF5;
+  --color-orange: #FF9F1C;
+  --color-teal: #2EC4B6;
+  --color-coral: #E71D36;
+  --color-basics: #3B82F6;
+  --color-frontend: #F97316;
+  --color-backend: #22C55E;
+  --color-mobile: #A855F7;
+  --color-infra: #06B6D4;
+  --color-ai: #EC4899;
+  --color-opencourses: #EAB308;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #FFFBF5;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+}
+
+.tab-active {
+  font-weight: 700;
+}
+
+/* smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}

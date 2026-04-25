@@ -1,0 +1,147 @@
+import type { Resource } from '../types'
+
+export const mobileResources: Resource[] = [
+  // Android
+  {
+    id: 'mob-01',
+    title: 'Android 开发者官方文档',
+    desc: 'Google官方Android开发文档，Kotlin/Jetpack Compose完整指南',
+    url: 'https://developer.android.com/docs',
+    category: 'mobile',
+    tags: ['Android', 'Kotlin', 'Google', '官方'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'en',
+    type: 'docs',
+    icon: '🤖',
+    tab: 'android'
+  },
+  {
+    id: 'mob-02',
+    title: 'Android Kotlin 开发入门（Google Codelab）',
+    desc: 'Google官方Kotlin Android开发互动教程，从零开始手把手教，有中文',
+    url: 'https://developer.android.com/courses/android-basics-compose/course',
+    category: 'mobile',
+    tags: ['Android', 'Kotlin', 'Compose', 'Google', 'Codelab'],
+    difficulty: 'beginner',
+    free: true,
+    lang: 'both',
+    type: 'course',
+    icon: '📱',
+    tab: 'android'
+  },
+  {
+    id: 'mob-03',
+    title: 'Kotlin 官方文档',
+    desc: 'JetBrains出品的Kotlin官方文档，现代Android开发首选语言',
+    url: 'https://kotlinlang.org/docs/home.html',
+    category: 'mobile',
+    tags: ['Kotlin', 'Android', 'JetBrains'],
+    difficulty: 'beginner',
+    free: true,
+    lang: 'en',
+    type: 'docs',
+    icon: '🎯',
+    tab: 'android'
+  },
+  // iOS
+  {
+    id: 'mob-04',
+    title: 'Apple Swift Tour',
+    desc: 'Apple官方Swift语言快速入门，交互式Playground，在浏览器即可运行',
+    url: 'https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour/',
+    category: 'mobile',
+    tags: ['Swift', 'iOS', 'Apple', '官方'],
+    difficulty: 'beginner',
+    free: true,
+    lang: 'en',
+    type: 'course',
+    icon: '🍎',
+    tab: 'ios'
+  },
+  {
+    id: 'mob-05',
+    title: 'Hacking with Swift',
+    desc: '100 Days of SwiftUI - 100天SwiftUI挑战，完全免费，项目导向学习',
+    url: 'https://www.hackingwithswift.com/100/swiftui',
+    category: 'mobile',
+    tags: ['Swift', 'SwiftUI', 'iOS', '免费', '项目实战'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'en',
+    type: 'course',
+    icon: '🔨',
+    tab: 'ios'
+  },
+  {
+    id: 'mob-06',
+    title: 'SwiftUI 官方教程',
+    desc: 'Apple官方SwiftUI教程，构建iOS/macOS应用，现代声明式UI框架',
+    url: 'https://developer.apple.com/tutorials/swiftui',
+    category: 'mobile',
+    tags: ['SwiftUI', 'iOS', 'Apple', '官方教程'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'en',
+    type: 'course',
+    icon: '🌟',
+    tab: 'ios'
+  },
+  // 跨平台
+  {
+    id: 'mob-07',
+    title: 'Flutter 官方文档',
+    desc: 'Google出品的跨平台UI框架，Dart语言，一套代码运行iOS/Android/Web/Desktop',
+    url: 'https://flutter.dev/docs',
+    category: 'mobile',
+    tags: ['Flutter', 'Dart', '跨平台', 'Google'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'en',
+    type: 'docs',
+    icon: '🦋',
+    tab: 'crossplatform'
+  },
+  {
+    id: 'mob-08',
+    title: 'Flutter 中文文档',
+    desc: 'Flutter官方文档中文版，覆盖Widget/状态管理/网络/动画全内容',
+    url: 'https://flutter.cn/docs',
+    category: 'mobile',
+    tags: ['Flutter', 'Dart', '跨平台', '中文'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'zh',
+    type: 'docs',
+    icon: '🦋',
+    tab: 'crossplatform'
+  },
+  {
+    id: 'mob-09',
+    title: 'React Native 官方文档',
+    desc: 'Meta出品的React Native文档，用JavaScript/React写原生iOS和Android应用',
+    url: 'https://reactnative.dev/docs/getting-started',
+    category: 'mobile',
+    tags: ['React Native', 'JavaScript', '跨平台', 'Meta'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'en',
+    type: 'docs',
+    icon: '📲',
+    tab: 'crossplatform'
+  },
+  {
+    id: 'mob-10',
+    title: 'Dart 语言文档',
+    desc: 'Dart官方文档，Flutter的编程语言，类型安全、面向对象、编译快',
+    url: 'https://dart.dev/guides',
+    category: 'mobile',
+    tags: ['Dart', 'Flutter', '编程语言'],
+    difficulty: 'beginner',
+    free: true,
+    lang: 'en',
+    type: 'docs',
+    icon: '🎯',
+    tab: 'crossplatform'
+  }
+]

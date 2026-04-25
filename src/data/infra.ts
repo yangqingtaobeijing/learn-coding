@@ -1,0 +1,177 @@
+import type { Resource } from '../types'
+
+export const infraResources: Resource[] = [
+  // 关系型数据库
+  {
+    id: 'infra-01',
+    title: 'SQLZoo',
+    desc: '免费交互式SQL学习平台，边写边运行SQL，从SELECT到JOIN到子查询',
+    url: 'https://sqlzoo.net/',
+    category: 'infra',
+    tags: ['SQL', 'MySQL', 'PostgreSQL', '交互式', '免费'],
+    difficulty: 'beginner',
+    free: true,
+    lang: 'en',
+    type: 'practice',
+    icon: '🗄️',
+    tab: 'rdb'
+  },
+  {
+    id: 'infra-02',
+    title: 'PostgreSQL 官方文档',
+    desc: 'PostgreSQL官方文档，功能强大的开源关系型数据库，支持JSON/全文搜索',
+    url: 'https://www.postgresql.org/docs/',
+    category: 'infra',
+    tags: ['PostgreSQL', 'SQL', '数据库', '官方'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'en',
+    type: 'docs',
+    icon: '🐘',
+    tab: 'rdb'
+  },
+  {
+    id: 'infra-03',
+    title: 'MySQL 8.0 参考手册（中文）',
+    desc: 'MySQL官方参考手册中文版，DBA必备，涵盖安装/SQL/优化/复制',
+    url: 'https://dev.mysql.com/doc/refman/8.0/en/',
+    category: 'infra',
+    tags: ['MySQL', 'SQL', '数据库', '官方'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'en',
+    type: 'docs',
+    icon: '🐬',
+    tab: 'rdb'
+  },
+  // NoSQL
+  {
+    id: 'infra-04',
+    title: 'MongoDB 大学（免费课程）',
+    desc: 'MongoDB官方在线大学，免费课程，从入门到M001/M100认证备考',
+    url: 'https://learn.mongodb.com/',
+    category: 'infra',
+    tags: ['MongoDB', 'NoSQL', '文档数据库', '免费课程'],
+    difficulty: 'beginner',
+    free: true,
+    lang: 'en',
+    type: 'course',
+    icon: '🍃',
+    tab: 'nosql'
+  },
+  {
+    id: 'infra-05',
+    title: 'Redis 官方文档',
+    desc: 'Redis官方文档，内存数据库/缓存/消息队列，支持多种数据结构',
+    url: 'https://redis.io/docs/',
+    category: 'infra',
+    tags: ['Redis', 'NoSQL', '缓存', '内存数据库'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'en',
+    type: 'docs',
+    icon: '🔴',
+    tab: 'nosql'
+  },
+  {
+    id: 'infra-06',
+    title: 'Redis 命令参考（中文）',
+    desc: 'Redis命令完整中文参考手册，每个命令都有中文说明和示例',
+    url: 'http://doc.redisfans.com/',
+    category: 'infra',
+    tags: ['Redis', 'NoSQL', '缓存', '中文'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'zh',
+    type: 'docs',
+    icon: '📕',
+    tab: 'nosql'
+  },
+  // Linux服务器
+  {
+    id: 'infra-07',
+    title: '鸟哥的Linux私房菜（网页版）',
+    desc: '中文Linux圣经！鸟哥带你从零到精通Linux，命令行/用户管理/Shell脚本/文件系统全覆盖',
+    url: 'https://linux.vbird.org/linux_basic/',
+    category: 'infra',
+    tags: ['Linux', '服务器', '命令行', '中文', '鸟哥'],
+    difficulty: 'beginner',
+    free: true,
+    lang: 'zh',
+    type: 'book',
+    icon: '🐧',
+    tab: 'linux'
+  },
+  {
+    id: 'infra-08',
+    title: 'Linux Journey',
+    desc: '交互式Linux学习网站，命令行/文件系统/进程/网络等模块化学习',
+    url: 'https://linuxjourney.com/',
+    category: 'infra',
+    tags: ['Linux', '命令行', '交互式', '免费'],
+    difficulty: 'beginner',
+    free: true,
+    lang: 'en',
+    type: 'course',
+    icon: '🗺️',
+    tab: 'linux'
+  },
+  // Docker
+  {
+    id: 'infra-09',
+    title: 'Docker 官方文档',
+    desc: 'Docker官方文档，容器化应用开发/部署，Dockerfile/Compose/网络/存储全解析',
+    url: 'https://docs.docker.com/',
+    category: 'infra',
+    tags: ['Docker', '容器', '部署', 'DevOps'],
+    difficulty: 'intermediate',
+    free: true,
+    lang: 'en',
+    type: 'docs',
+    icon: '🐳',
+    tab: 'docker'
+  },
+  {
+    id: 'infra-10',
+    title: 'Docker从入门到实践（中文书）',
+    desc: '国内最受欢迎的Docker中文教程书，从基础概念到生产部署，GitBook在线阅读',
+    url: 'https://yeasy.gitbook.io/docker_practice/',
+    category: 'infra',
+    tags: ['Docker', '容器', '中文', 'DevOps'],
+    difficulty: 'beginner',
+    free: true,
+    lang: 'zh',
+    type: 'book',
+    icon: '📗',
+    tab: 'docker'
+  },
+  // 云服务
+  {
+    id: 'infra-11',
+    title: 'AWS 技能生成器（免费层）',
+    desc: 'Amazon AWS官方免费培训平台，Cloud Practitioner入门课程，中英文皆有',
+    url: 'https://skillbuilder.aws/',
+    category: 'infra',
+    tags: ['AWS', '云服务', '免费培训', 'Amazon'],
+    difficulty: 'beginner',
+    free: true,
+    lang: 'both',
+    type: 'course',
+    icon: '☁️',
+    tab: 'cloud'
+  },
+  {
+    id: 'infra-12',
+    title: '阿里云文档中心',
+    desc: '阿里云官方文档，ECS/RDS/OSS/函数计算等主要产品完整教程，适合国内开发者',
+    url: 'https://help.aliyun.com/',
+    category: 'infra',
+    tags: ['阿里云', '云服务', '中文', 'ECS'],
+    difficulty: 'beginner',
+    free: true,
+    lang: 'zh',
+    type: 'docs',
+    icon: '☁️',
+    tab: 'cloud'
+  }
+]
